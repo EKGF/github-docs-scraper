@@ -16,6 +16,6 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: EKGF/grapharch/.github/workflows/publish-repository-pages.yml@78d0a0b11188a85b85da65b637bc8753b2ccb576
+    uses: EKGF/grapharch/.github/workflows/publish-repository-pages.yml@2c8a4e676ff859a9de82997d8ada928162ec3b63
     with:
       deploy: true
