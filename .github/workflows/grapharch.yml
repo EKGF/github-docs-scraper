@@ -1,0 +1,21 @@
+name: GraphArch documentation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: EKGF/grapharch/.github/workflows/publish-repository-pages.yml@51941253bbf2f00e2567ef7263a85aa7e2cdff98
+    with:
+      deploy: true
