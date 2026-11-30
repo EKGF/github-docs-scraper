@@ -11,3 +11,5 @@ jobs:
 
       - name: Conventional commits check
         uses: cocogitto/cocogitto-action@v4
+        with:
+          command: check
